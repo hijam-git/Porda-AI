@@ -5,7 +5,8 @@
     "download_url": "https://github.com/hijam-git/Porda-AI/releases/download/v2.3.0/PordaAI-Setup.exe",
     "mirror_url": "https://pub-2d19bad9d78c42f799ef01a05236aad6.r2.dev/porda-ai/assets/PordaAI-Setup.exe",
     "sha256": "e24111fd6eb38c1cac9708d8e61928982e4ead27d03b8097be36c8f44fb1b98a",
-    "size_bytes": 95186000
+    "size_bytes": 95186000,
+    "min_supported_version": "2.3.0"
   },
   "notes": "A big update that brings our new, more accurate detection model and makes Porda AI work even better together with the browser extension.\n\nWhat's new:\n• New detection model. More accurate at finding what should be covered, in your browser and on your whole screen.\n• Better with the extension. Where the Porda AI extension is on in your browser, the app lets it handle that window, so you get one clean cover and a smoother screen.\n• Covers stay on top. On Windows, covers no longer end up behind Chrome, VLC or other windows.\n• Simpler, calmer settings. Settings and dialogs now open like normal windows, and technical options are tucked away. New installs start with whole-screen protection off; turn it on from the tray or with Ctrl+Alt+P.\n• Fixed: the Quit box can no longer open behind Settings.",
   "published_at": "2026-12-10",
