@@ -21,7 +21,8 @@
       "sha256": "33e010192d203454675939d999de00cead853aaae478a7285439f9d786915c7d",
       "size_bytes": 121543160
     },
-    "version": "2.3.0"
+    "version": "2.3.0",
+    "min_supported_version": "2.3.0"
   },
   "macos": {
     "download_url": "https://github.com/hijam-git/Porda-AI/releases/download/v2.2.3/PordaAI-Setup.dmg",
