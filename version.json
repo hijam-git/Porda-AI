@@ -29,6 +29,7 @@
     "mirror_url": "https://pub-2d19bad9d78c42f799ef01a05236aad6.r2.dev/porda-ai/assets/PordaAI-Setup.dmg",
     "sha256": "65c99bda3698e6fd1f603443cd62aa4f8ef753297c1c563d0d36071b8f9cc4dc",
     "size_bytes": 127426761,
-    "version": "2.3.0"
+    "version": "2.3.0",
+    "min_supported_version": "2.3.0"
   }
 }
